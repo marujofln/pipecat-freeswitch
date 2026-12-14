@@ -514,6 +514,14 @@ Pipecat 1.14.0 (the unit and integration tests also pass on 1.16.0), FreeSWITCH 
 reproduced on 1.10.12), mod_audio_stream `da8b068` (community edition), Python 3.12. Codecs tested end to end: PCMU
 and Opus.
 
+## Related
+
+Troubleshooting the FreeSWITCH side (registrations, one-way audio, calls that drop at about 32 seconds, NAT,
+codecs, DTMF)? I packaged the method I use in production as an agent skill for Claude Code, Codex, Cursor and
+other agents:
+[FreeSWITCH & FusionPBX SIP Troubleshooter](https://www.agensi.io/skills/freeswitch-fusionpbx-sip-troubleshooter).
+There is also an [Asterisk & FreePBX version](https://www.agensi.io/skills/asterisk-freepbx-sip-troubleshooter).
+
 ## Contributing
 
 Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Report security vulnerabilities privately,
